@@ -7,4 +7,4 @@
 ### 2. 阴影。
     box-shadow: X轴偏移量 Y轴偏移量 [阴影模糊半径] [阴影扩展半径] [阴影颜色] [投影方式];
 
-    ![](http://img.mukewang.com/54292d620001ffb107080250.jpg)
+![](http://img.mukewang.com/54292d620001ffb107080250.jpg)
